@@ -1,4 +1,8 @@
-# <img src="docs/ods-icons/ods6-clean-water-and-sanitation.svg" width="40" alt="ODS 6"> Mapas_ODS_Front
+<p align="left">
+  <img src="docs/ods-icons/ods6-clean-water-and-sanitation.svg" width="50" alt="ODS 6">
+</p>
+
+# Mapas_ODS_Front
 
 Bem-vindo ao **MapasODS**!  
 
