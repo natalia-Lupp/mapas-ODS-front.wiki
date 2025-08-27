@@ -13,9 +13,9 @@ O objetivo é atender à **Agenda 2030** das **ODS (Objetivos de Desenvolvimento
 
 1. 📓 [[Descrição]]
 
-2. 🎨[[Prototipação de Telas]]
+2. 🎨 [[Prototipação de Telas]]
 
-3. 🛢️[[Database]]
+3. 🛢️ [[Database]]
 
 4. 🖧 [[Endpoints consumo]]
 
