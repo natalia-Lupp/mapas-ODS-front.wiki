@@ -23,4 +23,4 @@ O objetivo é atender à **Agenda 2030** das **ODS (Objetivos de Desenvolvimento
 
 5. 📅 [[Endpoints consumo mensal anual]]
 
-x. 🤝 [[Mantenedores]]
+6. 🤝 [[Mantenedores]]
