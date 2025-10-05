@@ -15,13 +15,20 @@ O MapasODS oferecerá uma interface amigável que permite á instituição reali
 **Entre as funcionalidades previstas, destacam-se:**
 
 - Aplicação de formulários personalizados para levantamento de dados institucionais relacionados à água potável e saneamento
-- Geração de gráficos e dashboards com base nos dados coletados
-- Apresentação dos dados parametrizados em tela
-- Exportação de relatórios para fins de auditoria, planejamento e divulgação de resultados
+- Geração de gráficos e dashboards com base nos dados coletados;
+- Apresentação dos dados parametrizados em tela;
+- Exportação de relatórios para fins de auditoria, planejamento e divulgação de resultados;
 
 ## Impacto Esperado
 
 - Facilitar a mensuração e o monitoramento de indicadores ligados ao ODS 6
-- Estimular a adoção de práticas mais sustentáveis nas instituições
-- Fornecer dados confiáveis para o planejamento de ações corretivas e preventivas
-- Ampliar a consciência institucional sobre os compromissos com a Agenda 2030
+- Estimular a adoção de práticas mais sustentáveis nas instituições;
+- Fornecer dados confiáveis para o planejamento de ações corretivas e preventivas;
+- Ampliar a consciência institucional sobre os compromissos com a Agenda 2030;
+
+## Publico Alvo
+- **Gestores e administradores institucionais** (diretores, coordenadores, setores de sustentabilidade e planejamento);
+- **Servidores técnicos e docentes** envolvidos em projetos de sustentabilidade;
+- **Comissões internas** responsáveis por acompanhar o cumprimento dos **Objetivos de Desenvolvimento Sustentável (ODS)**;
+- **Pesquisadores e estudantes** que desenvolvem estudos sobre sustentabilidade, saneamento e gestão ambiental.
+- Futuramente outras **unidades da UTFPR** interessadas em mensurar indicadores de sustentabilidade;
