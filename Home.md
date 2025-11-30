@@ -18,3 +18,5 @@ O objetivo é atender à **Agenda 2030** das **ODS (Objetivos de Desenvolvimento
 3. 🖥️ [[Decisões de Design System]]
 
 3. 🛢️ [[Database]]
+
+4. 📚 [[Bibliotecas Usadas]]
