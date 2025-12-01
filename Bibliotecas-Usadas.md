@@ -27,8 +27,14 @@ ng s -o
 
 ```
 
+Deve tambem instalar o TaillWind com o DasyUI
 
-Asssim como deve ser instalado 
+```
+npm install tailwindcss @tailwindcss/postcss postcss daisyui --force
+
+```
+
+e a cada nova iteração com o progeto é interesante rodar o comando
 
 ## Biblioteca de PDF e Orientações
 
