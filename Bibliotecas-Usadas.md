@@ -67,11 +67,11 @@ module.exports = {
 
 Faça o import do TaillWind no CSS Global
 
-```
 @import "tailwindcss/base";
 @import "tailwindcss/components";
 @import "tailwindcss/utilities";
-```
+
+
 Depois disso pode rodar o comando ng s -o novamente
 
 ## Biblioteca de PDF e Orientações
@@ -82,7 +82,8 @@ O prototipo faz uso de 2 bibliotecas para gerar o pdf de relatorio, elas podem s
 npm install html2pdf.js
 ```
 
-
+```
 npm install jspdf jspdf-autotable
+```
 
 Essas bibliotecas assim como outra possuem um conflito com o TaillWind e DasyUI por isso elas devem passar parametros de utilização como preto e branco então ainda não achamos uma bibliotecaque consiga imprimir os graficos ser uma perda de qualidade viavel.
