@@ -36,13 +36,12 @@ Depois ir para o arquivo .postcssrc.json criado apos instalar o TailWind com o D
 
 e deve passar a notação
 
-```
 {
   "plugins": {
     "@tailwindcss/postcss": {}
   }
 }
-```
+
 
 E depois rode o comando
 
@@ -52,7 +51,7 @@ npx tailwindcss init
 
 e depois vá ao arquivo tailwind.config.js e passe o configuração
 
-```
+
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
@@ -63,7 +62,7 @@ module.exports = {
   },
   plugins: [require('daisyui')],
 }
-``
+
 
 Faça o import do TaillWind no CSS Global
 
