@@ -49,22 +49,6 @@ E depois rode o comando
 npx tailwindcss init
 ```
 
-e depois vá ao arquivo tailwind.config.js e passe o configuração
-
-
-```javascript
-    /** @type {import('tailwindcss').Config} */
-    module.exports = {
-      content: [
-        "./src/**/*.{html,ts}",
-      ],
-      theme: {
-        extend: {},
-      },
-      plugins: [require('daisyui')],
-    }
-    ```
-
 Faça o import do TaillWind no CSS Global
 
 @import "tailwindcss/base";
